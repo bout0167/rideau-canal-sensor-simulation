@@ -114,6 +114,3 @@ Press `Ctrl + C` to stop the simulator.
 
 Values are randomly generated for demonstration purposes.
 
-## Related Repositories
-
-See the main project repository for the complete Azure architecture, data processing pipeline, dashboard and documentation.
